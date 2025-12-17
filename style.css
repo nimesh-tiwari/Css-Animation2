@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 62.5%;
+}
+body{
+    height: 100vh;
+    margin-top: 15rem;
+    display: flex;
+    justify-content: center;
+    background-color: #191825;
+}
+.pendulum{
+    width: 60rem;
+    height: 2.5rem;
+    background-color: #865ddf;
+    border-radius: 0.5rem;
+    display: flex;
+    justify-content: center;
+    gap: 6rem;
+}
+.strings{
+    width: 0.5rem;
+    height: 28rem;
+    background-color: #865ddf;
+    position: relative;
+}
+.strings::before{
+    content: "";
+    background-color: #865ddf;
+    height: 6.35rem;
+    width: 6.35rem;
+    position: absolute;
+    top: 90%;
+    left: -2.7rem;
+    border-radius: 50%;
+}
+.strings:first-child{
+    animation: left-swing 2s ease-in-out infinite ;
+    transform-origin: top left;
+}
+.strings:last-child{
+    animation: right-swing 2s ease-in-out 1s infinite ;
+    transform-origin: top right;}
+
+
+@keyframes left-swing{
+    0%{
+        rotate: 0deg;
+    }
+    25%{
+        rotate: 30deg;
+    }
+    50%{
+        rotate: 0deg;
+    }
+    100%{
+        rotate: 0deg;
+    }
+
+}
+@keyframes right-swing{
+    0%{
+        rotate: 0deg;
+    }
+    25%{
+        rotate: -30deg;
+    }
+    50%{
+        rotate: 0deg;
+    }
+    100%{
+        rotate: 0deg;
+    }
+
+}
